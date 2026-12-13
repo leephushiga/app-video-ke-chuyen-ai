@@ -1,0 +1,8 @@
+{
+  "description": "An AI story-video studio app where the user enters an idea and manages projects with scenes, narration lines, and image prompts to produce narrated videos with bilingual subtitles.",
+  "entry": "client/dist/index.html",
+  "name": "App Video Kể Chuyện AI",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "app-video-ke-chuyen-ai"
+}

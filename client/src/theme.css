@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #f1e7d7;
+  --surface: #fffaf0;
+  --surface-2: #eadfc9;
+  --stage: #17120e;
+  --text: #241b12;
+  --dim: #756650;
+  --border: #d8c8ab;
+  --accent: #d63a24;
+  --on-accent: #fff7ea;
+  --amber: #d98a12;
+  --teal: #167a6d;
+  --paper: #fffaf0;
+  --radius: 16px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14110f;
+    --surface: #201b17;
+    --surface-2: #2a231d;
+    --stage: #0c0a08;
+    --text: #f4ead9;
+    --dim: #b3a48d;
+    --border: #40362b;
+    --accent: #f0563a;
+    --on-accent: #fff7ea;
+    --amber: #f2b33d;
+    --teal: #3ec6b2;
+    --paper: #f4ead9;
+  }
+}
+
+@layer base {
+  html { font-family: var(--font-sans); }
+  body { background: var(--bg); color: var(--text); }
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.5rem;
+  }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; opacity: .55; }
+  input, textarea, select {
+    outline: none;
+  }
+  input:focus-visible, textarea:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible {
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 45%, transparent);
+  }
+}
+
+@keyframes kenburns {
+  from { transform: scale(1.02) translate(0, 0); }
+  to { transform: scale(1.14) translate(-1.5%, -2%); }
+}
+.kenburns { animation: kenburns 8s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) {
+  .kenburns { animation: none; }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .45; transform: scale(.8); }
+}
+.rec-dot { animation: pulse-dot 1.2s ease-in-out infinite; }

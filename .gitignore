@@ -1,0 +1,30 @@
+# User data — never publish
+app.db
+app.db-shm
+app.db-wal
+blobs/
+clip-refs/
+
+# Internal notes / provenance
+DATA-PLAN.md
+AGENTS.md
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+
+# Build output and tooling state
+.space-build/
+.space-build-cvm/
+.harness/
+audits/
+client/dist/
+client/dist-cvm/
+server/dist/
+server/.generated/
+*.tsbuildinfo
+*.tsbuildinfo.*
+.xmds-icon
+
+# Dependencies (bun.lock records machine-local file: paths)
+node_modules/
+.bun-cache/
+bun.lock
